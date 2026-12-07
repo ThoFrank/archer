@@ -420,13 +420,13 @@ GEM
       attr_required (>= 0.0.5)
       faraday (~> 2.0)
       faraday-follow_redirects
-    tailwindcss-rails (3.3.2)
+    tailwindcss-rails (4.7.0)
       railties (>= 7.0.0)
-      tailwindcss-ruby (~> 3.0)
-    tailwindcss-ruby (3.4.19-aarch64-linux)
-    tailwindcss-ruby (3.4.19-arm64-darwin)
-    tailwindcss-ruby (3.4.19-x86_64-darwin)
-    tailwindcss-ruby (3.4.19-x86_64-linux)
+      tailwindcss-ruby (~> 4.0)
+    tailwindcss-ruby (4.3.5-aarch64-linux-gnu)
+    tailwindcss-ruby (4.3.5-arm64-darwin)
+    tailwindcss-ruby (4.3.5-x86_64-darwin)
+    tailwindcss-ruby (4.3.5-x86_64-linux-gnu)
     thor (1.5.0)
     thruster (0.1.28-aarch64-linux)
     thruster (0.1.28-arm64-darwin)
@@ -500,7 +500,7 @@ DEPENDENCIES
   sprockets-rails
   sqlite3 (>= 2.1)
   stimulus-rails
-  tailwindcss-rails (~> 3.3)
+  tailwindcss-rails (~> 4.7)
   thruster
   turbo-rails
   tzinfo-data
